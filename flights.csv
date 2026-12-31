@@ -1,0 +1,1 @@
+direction,id,date,date_jalali,flight_number,airline_en,airline_fa,airport_en,airport_fa,flight_type,scheduled,estimated,actual,dispatch_status_en,dispatch_status_fa,remark_en,remark_fa,board_status_en,board_status_fa,belt,board_registration,board_aircraft,gate,check_in_text,id_control,first_seen,last_seen,gone_at,changes
